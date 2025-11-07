@@ -57,3 +57,9 @@
     boolean getDEBUG() return false;
     boolean getRECOVER_STACK_TRACES() return false;
 }
+
+# 保留整个 model 包的类和字段
+-keep class com.github.kr328.clash.network.** { *; }
+-keepclassmembers class com.github.kr328.clash.network.** {
+    <fields>;
+}
